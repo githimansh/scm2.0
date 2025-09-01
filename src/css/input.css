@@ -1,0 +1,4 @@
+@import "tailwindcss";
+@import "tailwindcss/preflight"; /* replaces @tailwind base */
+@import "tailwindcss/utilities"; /* replaces @tailwind utilities */
+@import "tailwindcss/components"; /* replaces @tailwind components */
